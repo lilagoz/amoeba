@@ -1,0 +1,17 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<publishData>
+  <publishProfile publishUrl="C:\inetpub\wwwroot" deleteExistingFiles="False" ftpAnonymousLogin="False" ftpPassiveMode="True" msdeploySite="" msdeploySiteID="" msdeployRemoteSitePhysicalPath="" msdeployAllowUntrustedCertificate="False" msdeploySkipExtraFilesOnServer="True" msdeployMarkAsApp="False" profileName="Profile1" publishMethod="FileSystem" replaceMatchingFiles="True" userName="" savePWD="False" userPWD="" SelectedForPublish="True">
+    <file relUrl="bacteria.jpg" publishTime="08/13/2011 13:12:08" />
+    <file relUrl="bacteria2.jpg" publishTime="08/13/2011 13:12:08" />
+    <file relUrl="index.html" publishTime="08/13/2011 14:59:35" />
+    <file relUrl="bin/AmoebaSL.Web.pdb" publishTime="08/15/2011 09:47:29" />
+    <file relUrl="Web.config" publishTime="08/13/2011 12:17:39" />
+    <file relUrl="Silverlight.js" publishTime="08/13/2011 10:37:35" />
+    <file relUrl="index0.aspx" publishTime="08/13/2011 10:37:35" />
+    <file relUrl="Ameoba.Master" publishTime="08/13/2011 13:10:50" />
+    <file relUrl="aaa.css" publishTime="08/13/2011 13:26:18" />
+    <file relUrl="index.aspx" publishTime="08/13/2011 13:20:57" />
+    <file relUrl="bin/AmoebaSL.Web.dll" publishTime="08/15/2011 09:47:29" />
+    <file relUrl="ClientBin/AmoebaSL.xap" publishTime="08/15/2011 09:47:46" />
+  </publishProfile>
+</publishData>

@@ -1,0 +1,19 @@
+﻿____Feltételek___:
+
+Játékmester:
+- Uralja a világot
+- Uralja a Játékosokat
+- Dirigál a játékosoknak
+
+
+Világ:
+- Lehet bármilyen széles
+- Lehet bármilyen magas
+- Lehet akárhány játékos
+- Világ feladata a játékosok sorrendjét felállítani
+- Világ feladata szólni a játékosnak hogy ő jön.
+
+
+Játékos:
+- Boldogulnia kell bármilyen világban.
+- Meg kell bírkóznia akár több játékossal is
